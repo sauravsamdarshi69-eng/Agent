@@ -1,0 +1,6 @@
+{
+  "name": "PrepWise — Restaurant Prep Waste Reducer",
+  "description": "AI-powered kitchen preparation optimization, demand forecasting, inventory tracking, and food waste reduction platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
